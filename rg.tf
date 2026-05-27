@@ -8,3 +8,10 @@ resource "azurerm_resource_group" "rg0002" {
   location = "central us"
 }
 
+resource "azurerm_resource_group" "rg0003" {
+  name="rg0002-dhwaja"
+  location = "central us"
+}
+
+
+
